@@ -9,5 +9,12 @@
     "2026-12-09",
     "2026-12-29"
   ],
-  "bloodTarget": 30000
+  "bloodTarget": 30000,
+  "altar": [
+    {
+      "h": "d16100fa36d69c636ba63677fa854ae4bceecf7f221283067517de4630f2a149",
+      "look": "flytrap",
+      "line": "Something in the candles goes snap. The Flytrap is yours. Thank you for the bug."
+    }
+  ]
 }
